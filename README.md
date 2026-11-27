@@ -54,6 +54,14 @@ does not lower the exponent of matrix multiplication by itself, and we never say
 Floating-point or approximate schemes, coefficients outside the rationals (a later track), and claims
 without a scheme.
 
+## How to attack it
+
+Where the records look softest (7x7x7 first), the methods that moved them since 2022, what runs on a laptop and honest odds: [SOLVING.md](SOLVING.md).
+
+## Work that set no record
+
+Days without a record still count here: add what you tried, how far it got and why it stopped to the attempts log. It earns no record, and it saves the next person the same days. See [ATTEMPTS.md](ATTEMPTS.md).
+
 ## Licence and sources
 
 Code Apache-2.0, schemes CC-BY-4.0. Baseline: the catalogue at https://fmm.univ-lille.fr/ (A. Sedoglavic)
