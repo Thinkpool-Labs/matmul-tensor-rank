@@ -18,6 +18,7 @@ from __future__ import annotations
 
 import json
 import math
+import re
 import sys
 from fractions import Fraction
 from pathlib import Path
@@ -31,20 +32,32 @@ PRIMES = [2147483647, 2147483629, 2147483587, 2147483579, 2147483563, 2147483549
           2147483269, 2147483249, 2147483237, 2147483179, 2147483171, 2147483137]
 
 
+COEFF = re.compile(r"^-?[0-9]{1,%d}(/[1-9][0-9]{0,%d})?$" % (MAX_DIGITS, MAX_DIGITS - 1))
+
+
 def frac(x) -> Fraction:
-    if isinstance(x, bool) or isinstance(x, float):
+    """An integer, or a string 'p' or 'p/q' of at most 40 digits each. Checked by shape before
+    anything is parsed: Fraction('1e30000000') would build a 30-million-digit number first."""
+    if isinstance(x, bool) or not isinstance(x, (int, str)):
         raise ValueError("coefficients are integers or strings like '-1/2', never floats")
-    f = Fraction(x) if isinstance(x, int) else Fraction(str(x))
-    if len(str(abs(f.numerator))) > MAX_DIGITS or len(str(f.denominator)) > MAX_DIGITS:
-        raise ValueError(f"coefficient {x!r} is too large")
-    return f
+    if isinstance(x, int):
+        if abs(x) >= 10**MAX_DIGITS:
+            raise ValueError("coefficient too large")
+        return Fraction(x)
+    if not COEFF.match(x):
+        raise ValueError(f"coefficient {x[:60]!r} is not an integer or p/q of at most {MAX_DIGITS} digits")
+    return Fraction(x)
 
 
 def parse(s: dict):
     extra = set(s) - {"format", "field", "U", "V", "W", "author", "note", "source"}
     if extra:
         raise ValueError(f"unknown keys: {sorted(extra)}")
-    n, m, p = (int(v) for v in s["format"])
+    fmt = s["format"]
+    if not (isinstance(fmt, list) and len(fmt) == 3
+            and all(isinstance(v, int) and not isinstance(v, bool) for v in fmt)):
+        raise ValueError("format is a list of three integers")
+    n, m, p = fmt
     if not all(1 <= d <= MAX_DIM for d in (n, m, p)):
         raise ValueError(f"each dimension is 1..{MAX_DIM}")
     if s.get("field", "Q") != "Q":

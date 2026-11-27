@@ -98,3 +98,19 @@ def test_refuses_floats_and_bad_shapes():
         check(s)
     with pytest.raises(ValueError):
         check({**strassen(), "field": "Z2"})
+
+
+def test_exponent_strings_are_refused_before_parsing():
+    import time
+    s = strassen()
+    s["U"][0][0] = "1e30000000"
+    t = time.time()
+    with pytest.raises(ValueError):
+        check(s)
+    assert time.time() - t < 1
+
+
+def test_format_must_be_three_integers():
+    for fmt in ([2.9, 2, 2], ["2", "2", "2"], "222", [2, 2], [True, 2, 2]):
+        with pytest.raises(ValueError):
+            check({**strassen(), "format": fmt})

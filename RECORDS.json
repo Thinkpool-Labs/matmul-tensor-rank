@@ -1,5 +1,5 @@
 {
- "note": "Best rank over Q with a scheme proved exactly, per format (any order of n, m, p). Baseline: the fmm.univ-lille.fr catalogue (A. Sedoglavic) as checked by github.com/chrispbsmolen/fmmcheck (MIT), snapshot 2026-11-04. The host adds a row when a contribution is accepted.",
+ "note": "Best rank over Q with a scheme proved exactly, per format (any order of n, m, p). Baseline: the fmm.univ-lille.fr catalogue (A. Sedoglavic) as checked by github.com/chrispbsmolen/fmmcheck (MIT), snapshot 2026-11-04. The host adds a row when a contribution is accepted. A shape whose catalogue_claims is lower than its proved rank counts as beaten only below the claim.",
  "records": [
   {
    "format": "1x1x1",
@@ -226,37 +226,37 @@
   {
    "format": "2x2x3",
    "rank": 11,
-   "source": "Hopcroft and Kerr 1971; ceil(7k/2), optimal (Alekseyev)",
+   "source": "Hopcroft and Kerr 1971, ceil(7k/2) (an upper bound; 2x2x3 = 11 is proved optimal, Alekseyev 1985)",
    "catalogue_claims": null
   },
   {
    "format": "2x2x4",
    "rank": 14,
-   "source": "Hopcroft and Kerr 1971; ceil(7k/2), optimal (Alekseyev)",
+   "source": "Hopcroft and Kerr 1971, ceil(7k/2) (an upper bound; 2x2x3 = 11 is proved optimal, Alekseyev 1985)",
    "catalogue_claims": null
   },
   {
    "format": "2x2x5",
    "rank": 18,
-   "source": "Hopcroft and Kerr 1971; ceil(7k/2), optimal (Alekseyev)",
+   "source": "Hopcroft and Kerr 1971, ceil(7k/2) (an upper bound; 2x2x3 = 11 is proved optimal, Alekseyev 1985)",
    "catalogue_claims": null
   },
   {
    "format": "2x2x6",
    "rank": 21,
-   "source": "Hopcroft and Kerr 1971; ceil(7k/2), optimal (Alekseyev)",
+   "source": "Hopcroft and Kerr 1971, ceil(7k/2) (an upper bound; 2x2x3 = 11 is proved optimal, Alekseyev 1985)",
    "catalogue_claims": null
   },
   {
    "format": "2x2x7",
    "rank": 25,
-   "source": "Hopcroft and Kerr 1971; ceil(7k/2), optimal (Alekseyev)",
+   "source": "Hopcroft and Kerr 1971, ceil(7k/2) (an upper bound; 2x2x3 = 11 is proved optimal, Alekseyev 1985)",
    "catalogue_claims": null
   },
   {
    "format": "2x2x8",
    "rank": 28,
-   "source": "Hopcroft and Kerr 1971; ceil(7k/2), optimal (Alekseyev)",
+   "source": "Hopcroft and Kerr 1971, ceil(7k/2) (an upper bound; 2x2x3 = 11 is proved optimal, Alekseyev 1985)",
    "catalogue_claims": null
   },
   {
@@ -304,7 +304,7 @@
   {
    "format": "2x4x5",
    "rank": 32,
-   "source": "Novikov et ali (AlphaEvolve 2025)",
+   "source": "Novikov et al. (AlphaEvolve 2025)",
    "catalogue_claims": null
   },
   {
@@ -316,13 +316,13 @@
   {
    "format": "2x4x7",
    "rank": 45,
-   "source": "Novikov et ali (AlphaEvolve 2025)",
+   "source": "Novikov et al. (AlphaEvolve 2025)",
    "catalogue_claims": null
   },
   {
    "format": "2x4x8",
    "rank": 51,
-   "source": "Novikov et ali (AlphaEvolve 2025)",
+   "source": "Novikov et al. (AlphaEvolve 2025)",
    "catalogue_claims": null
   },
   {
@@ -334,7 +334,7 @@
   {
    "format": "2x5x6",
    "rank": 47,
-   "source": "Novikov et ali (AlphaEvolve 2025)",
+   "source": "Novikov et al. (AlphaEvolve 2025)",
    "catalogue_claims": null
   },
   {
@@ -430,19 +430,19 @@
   {
    "format": "3x4x5",
    "rank": 47,
-   "source": "Fawzi et ali 2022",
+   "source": "Fawzi et al. 2022",
    "catalogue_claims": null
   },
   {
    "format": "3x4x6",
    "rank": 54,
-   "source": "Novikov et ali (AlphaEvolve 2025)",
+   "source": "Novikov et al. (AlphaEvolve 2025)",
    "catalogue_claims": null
   },
   {
    "format": "3x4x7",
    "rank": 63,
-   "source": "Novikov et ali (AlphaEvolve 2025)",
+   "source": "Novikov et al. (AlphaEvolve 2025)",
    "catalogue_claims": null
   },
   {
@@ -460,7 +460,7 @@
   {
    "format": "3x5x6",
    "rank": 68,
-   "source": "Novikov et ali (AlphaEvolve 2025)",
+   "source": "Novikov et al. (AlphaEvolve 2025)",
    "catalogue_claims": null
   },
   {
@@ -514,13 +514,13 @@
   {
    "format": "4x4x4",
    "rank": 48,
-   "source": "Novikov et ali (AlphaEvolve 2025)",
+   "source": "48 over Q: Dumas, Pernet and Sedoglavic 2025 (arXiv:2506.13242), after AlphaEvolve's 48 over C (2025)",
    "catalogue_claims": null
   },
   {
    "format": "4x4x5",
    "rank": 61,
-   "source": "Novikov et ali (AlphaEvolve 2025)",
+   "source": "Novikov et al. (AlphaEvolve 2025)",
    "catalogue_claims": null
   },
   {
@@ -532,7 +532,7 @@
   {
    "format": "4x4x7",
    "rank": 85,
-   "source": "Novikov et ali (AlphaEvolve 2025)",
+   "source": "Novikov et al. (AlphaEvolve 2025)",
    "catalogue_claims": null
   },
   {
@@ -544,7 +544,7 @@
   {
    "format": "4x5x5",
    "rank": 76,
-   "source": "Fawzi et ali 2022",
+   "source": "Fawzi et al. 2022",
    "catalogue_claims": null
   },
   {

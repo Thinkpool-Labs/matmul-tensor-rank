@@ -10,7 +10,7 @@ is a scheme a script proves correct.
 | shape | multiplications | from |
 | --- | --- | --- |
 | 3x3x3 | 23 | Laderman 1976 (the best lower bound is 19) |
-| 4x4x4 | 48 | AlphaEvolve 2025 |
+| 4x4x4 | 48 | AlphaEvolve 2025 over C; over Q, Dumas, Pernet and Sedoglavic 2025 |
 | 3x4x5 | 47 | AlphaTensor 2022 |
 | 5x5x5 | 93 | Moosbauer and Poole 2025 |
 | 7x7x7 | 249 | stitched from smaller schemes |
@@ -41,8 +41,12 @@ of n, m and p, so a 5x4x3 scheme competes with the 3x4x5 record.
 
 ## Score and credit
 
-A scheme with fewer triads than the record for its shape is a new record, and the first one takes it.
-Matching a record with a genuinely different scheme is "also found". A smaller rank for one small shape
+A scheme with fewer triads than the record for its shape is a new record here. Priority goes to the
+earliest submission. Because flip-graph papers move shapes every month, a record is called "new to the
+literature" only after a maintainer checks the current catalogue and arXiv; a scheme copied from either
+is "reproduced". Where the catalogue claims a lower rank than any scheme we could prove (4x4x8), only a
+rank below the claim counts. Contributions add files; authorship lives in `RECORDS.json`, which only
+the host writes. Matching a record with a genuinely different scheme is "also found". A smaller rank for one small shape
 does not lower the exponent of matrix multiplication by itself, and we never say it does.
 
 ## Not in scope
