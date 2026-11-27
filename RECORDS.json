@@ -1,0 +1,725 @@
+{
+ "note": "Best rank over Q with a scheme proved exactly, per format (any order of n, m, p). Baseline: the fmm.univ-lille.fr catalogue (A. Sedoglavic) as checked by github.com/chrispbsmolen/fmmcheck (MIT), snapshot 2026-11-04. The host adds a row when a contribution is accepted.",
+ "records": [
+  {
+   "format": "1x1x1",
+   "rank": 1,
+   "source": "schoolbook; optimal (rank of <1,m,p> is mp)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "1x1x2",
+   "rank": 2,
+   "source": "schoolbook; optimal (rank of <1,m,p> is mp)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "1x1x3",
+   "rank": 3,
+   "source": "schoolbook; optimal (rank of <1,m,p> is mp)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "1x1x4",
+   "rank": 4,
+   "source": "schoolbook; optimal (rank of <1,m,p> is mp)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "1x1x5",
+   "rank": 5,
+   "source": "schoolbook; optimal (rank of <1,m,p> is mp)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "1x1x6",
+   "rank": 6,
+   "source": "schoolbook; optimal (rank of <1,m,p> is mp)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "1x1x7",
+   "rank": 7,
+   "source": "schoolbook; optimal (rank of <1,m,p> is mp)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "1x1x8",
+   "rank": 8,
+   "source": "schoolbook; optimal (rank of <1,m,p> is mp)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "1x2x2",
+   "rank": 4,
+   "source": "schoolbook; optimal (rank of <1,m,p> is mp)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "1x2x3",
+   "rank": 6,
+   "source": "schoolbook; optimal (rank of <1,m,p> is mp)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "1x2x4",
+   "rank": 8,
+   "source": "schoolbook; optimal (rank of <1,m,p> is mp)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "1x2x5",
+   "rank": 10,
+   "source": "schoolbook; optimal (rank of <1,m,p> is mp)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "1x2x6",
+   "rank": 12,
+   "source": "schoolbook; optimal (rank of <1,m,p> is mp)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "1x2x7",
+   "rank": 14,
+   "source": "schoolbook; optimal (rank of <1,m,p> is mp)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "1x2x8",
+   "rank": 16,
+   "source": "schoolbook; optimal (rank of <1,m,p> is mp)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "1x3x3",
+   "rank": 9,
+   "source": "schoolbook; optimal (rank of <1,m,p> is mp)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "1x3x4",
+   "rank": 12,
+   "source": "schoolbook; optimal (rank of <1,m,p> is mp)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "1x3x5",
+   "rank": 15,
+   "source": "schoolbook; optimal (rank of <1,m,p> is mp)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "1x3x6",
+   "rank": 18,
+   "source": "schoolbook; optimal (rank of <1,m,p> is mp)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "1x3x7",
+   "rank": 21,
+   "source": "schoolbook; optimal (rank of <1,m,p> is mp)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "1x3x8",
+   "rank": 24,
+   "source": "schoolbook; optimal (rank of <1,m,p> is mp)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "1x4x4",
+   "rank": 16,
+   "source": "schoolbook; optimal (rank of <1,m,p> is mp)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "1x4x5",
+   "rank": 20,
+   "source": "schoolbook; optimal (rank of <1,m,p> is mp)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "1x4x6",
+   "rank": 24,
+   "source": "schoolbook; optimal (rank of <1,m,p> is mp)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "1x4x7",
+   "rank": 28,
+   "source": "schoolbook; optimal (rank of <1,m,p> is mp)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "1x4x8",
+   "rank": 32,
+   "source": "schoolbook; optimal (rank of <1,m,p> is mp)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "1x5x5",
+   "rank": 25,
+   "source": "schoolbook; optimal (rank of <1,m,p> is mp)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "1x5x6",
+   "rank": 30,
+   "source": "schoolbook; optimal (rank of <1,m,p> is mp)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "1x5x7",
+   "rank": 35,
+   "source": "schoolbook; optimal (rank of <1,m,p> is mp)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "1x5x8",
+   "rank": 40,
+   "source": "schoolbook; optimal (rank of <1,m,p> is mp)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "1x6x6",
+   "rank": 36,
+   "source": "schoolbook; optimal (rank of <1,m,p> is mp)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "1x6x7",
+   "rank": 42,
+   "source": "schoolbook; optimal (rank of <1,m,p> is mp)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "1x6x8",
+   "rank": 48,
+   "source": "schoolbook; optimal (rank of <1,m,p> is mp)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "1x7x7",
+   "rank": 49,
+   "source": "schoolbook; optimal (rank of <1,m,p> is mp)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "1x7x8",
+   "rank": 56,
+   "source": "schoolbook; optimal (rank of <1,m,p> is mp)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "1x8x8",
+   "rank": 64,
+   "source": "schoolbook; optimal (rank of <1,m,p> is mp)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "2x2x2",
+   "rank": 7,
+   "source": "Strassen 1969",
+   "catalogue_claims": null
+  },
+  {
+   "format": "2x2x3",
+   "rank": 11,
+   "source": "Hopcroft and Kerr 1971; ceil(7k/2), optimal (Alekseyev)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "2x2x4",
+   "rank": 14,
+   "source": "Hopcroft and Kerr 1971; ceil(7k/2), optimal (Alekseyev)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "2x2x5",
+   "rank": 18,
+   "source": "Hopcroft and Kerr 1971; ceil(7k/2), optimal (Alekseyev)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "2x2x6",
+   "rank": 21,
+   "source": "Hopcroft and Kerr 1971; ceil(7k/2), optimal (Alekseyev)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "2x2x7",
+   "rank": 25,
+   "source": "Hopcroft and Kerr 1971; ceil(7k/2), optimal (Alekseyev)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "2x2x8",
+   "rank": 28,
+   "source": "Hopcroft and Kerr 1971; ceil(7k/2), optimal (Alekseyev)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "2x3x3",
+   "rank": 15,
+   "source": "Hopcroft and Kerr 1971",
+   "catalogue_claims": null
+  },
+  {
+   "format": "2x3x4",
+   "rank": 20,
+   "source": "Hopcroft and Kerr 1971",
+   "catalogue_claims": null
+  },
+  {
+   "format": "2x3x5",
+   "rank": 25,
+   "source": "Hopcroft and Kerr 1971",
+   "catalogue_claims": null
+  },
+  {
+   "format": "2x3x6",
+   "rank": 30,
+   "source": "⟨1×1×2:2⟩ ⊗ ⟨2×3×3:15⟩",
+   "catalogue_claims": null
+  },
+  {
+   "format": "2x3x7",
+   "rank": 35,
+   "source": "⟨2×3×3:15⟩ + ⟨2×3×4:20⟩",
+   "catalogue_claims": null
+  },
+  {
+   "format": "2x3x8",
+   "rank": 40,
+   "source": "⟨1×1×2:2⟩ ⊗ ⟨2×3×4:20⟩",
+   "catalogue_claims": null
+  },
+  {
+   "format": "2x4x4",
+   "rank": 26,
+   "source": "Hopcroft and Kerr 1971",
+   "catalogue_claims": null
+  },
+  {
+   "format": "2x4x5",
+   "rank": 32,
+   "source": "Novikov et ali (AlphaEvolve 2025)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "2x4x6",
+   "rank": 39,
+   "source": "Hopcroft and Kerr 1971",
+   "catalogue_claims": null
+  },
+  {
+   "format": "2x4x7",
+   "rank": 45,
+   "source": "Novikov et ali (AlphaEvolve 2025)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "2x4x8",
+   "rank": 51,
+   "source": "Novikov et ali (AlphaEvolve 2025)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "2x5x5",
+   "rank": 40,
+   "source": "Hopcroft and Kerr 1971",
+   "catalogue_claims": null
+  },
+  {
+   "format": "2x5x6",
+   "rank": 47,
+   "source": "Novikov et ali (AlphaEvolve 2025)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "2x5x7",
+   "rank": 55,
+   "source": "Kauers and Wood 2025",
+   "catalogue_claims": null
+  },
+  {
+   "format": "2x5x8",
+   "rank": 63,
+   "source": "Kauers and Wood 2025",
+   "catalogue_claims": null
+  },
+  {
+   "format": "2x6x6",
+   "rank": 56,
+   "source": "Kauers and Moosbauer 2023",
+   "catalogue_claims": null
+  },
+  {
+   "format": "2x6x7",
+   "rank": 66,
+   "source": "Kauers and Wood 2025",
+   "catalogue_claims": null
+  },
+  {
+   "format": "2x6x8",
+   "rank": 75,
+   "source": "Kauers and Wood 2025",
+   "catalogue_claims": null
+  },
+  {
+   "format": "2x7x7",
+   "rank": 76,
+   "source": "Kauers and Wood 2025",
+   "catalogue_claims": null
+  },
+  {
+   "format": "2x7x8",
+   "rank": 88,
+   "source": "Hopcroft and Kerr 1971",
+   "catalogue_claims": null
+  },
+  {
+   "format": "2x8x8",
+   "rank": 100,
+   "source": "Hopcroft and Kerr 1971",
+   "catalogue_claims": null
+  },
+  {
+   "format": "3x3x3",
+   "rank": 23,
+   "source": "Laderman 1976",
+   "catalogue_claims": null
+  },
+  {
+   "format": "3x3x4",
+   "rank": 29,
+   "source": "Smirnov 2013",
+   "catalogue_claims": null
+  },
+  {
+   "format": "3x3x5",
+   "rank": 36,
+   "source": "Smirnov 2013",
+   "catalogue_claims": null
+  },
+  {
+   "format": "3x3x6",
+   "rank": 40,
+   "source": "Smirnov 2013",
+   "catalogue_claims": null
+  },
+  {
+   "format": "3x3x7",
+   "rank": 49,
+   "source": "⟨3×3×1:9⟩ + ⟨3×3×6:40⟩",
+   "catalogue_claims": null
+  },
+  {
+   "format": "3x3x8",
+   "rank": 55,
+   "source": "⟨3×3×6:40⟩ + ⟨3×3×2:15⟩",
+   "catalogue_claims": null
+  },
+  {
+   "format": "3x4x4",
+   "rank": 38,
+   "source": "Smirnov 2013",
+   "catalogue_claims": null
+  },
+  {
+   "format": "3x4x5",
+   "rank": 47,
+   "source": "Fawzi et ali 2022",
+   "catalogue_claims": null
+  },
+  {
+   "format": "3x4x6",
+   "rank": 54,
+   "source": "Novikov et ali (AlphaEvolve 2025)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "3x4x7",
+   "rank": 63,
+   "source": "Novikov et ali (AlphaEvolve 2025)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "3x4x8",
+   "rank": 73,
+   "source": "Kauers and Wood 2025",
+   "catalogue_claims": null
+  },
+  {
+   "format": "3x5x5",
+   "rank": 58,
+   "source": "Sedoglavic and Smirnov 2021",
+   "catalogue_claims": null
+  },
+  {
+   "format": "3x5x6",
+   "rank": 68,
+   "source": "Novikov et ali (AlphaEvolve 2025)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "3x5x7",
+   "rank": 79,
+   "source": "Kauers and Wood 2025",
+   "catalogue_claims": null
+  },
+  {
+   "format": "3x5x8",
+   "rank": 90,
+   "source": "Kauers and Wood 2025",
+   "catalogue_claims": null
+  },
+  {
+   "format": "3x6x6",
+   "rank": 80,
+   "source": "⟨1×2×1:2⟩ ⊗ ⟨3×3×6:40⟩",
+   "catalogue_claims": null
+  },
+  {
+   "format": "3x6x7",
+   "rank": 94,
+   "source": "⟨3×6×3:40⟩ + ⟨3×6×4:54⟩",
+   "catalogue_claims": null
+  },
+  {
+   "format": "3x6x8",
+   "rank": 108,
+   "source": "⟨1×1×2:2⟩ ⊗ ⟨3×6×4:54⟩",
+   "catalogue_claims": null
+  },
+  {
+   "format": "3x7x7",
+   "rank": 111,
+   "source": "Kauers and Wood 2025",
+   "catalogue_claims": null
+  },
+  {
+   "format": "3x7x8",
+   "rank": 126,
+   "source": "⟨1×1×2:2⟩ ⊗ ⟨3×7×4:63⟩",
+   "catalogue_claims": null
+  },
+  {
+   "format": "3x8x8",
+   "rank": 145,
+   "source": "⟨3×8×3:55⟩ + ⟨3×8×5:90⟩",
+   "catalogue_claims": null
+  },
+  {
+   "format": "4x4x4",
+   "rank": 48,
+   "source": "Novikov et ali (AlphaEvolve 2025)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "4x4x5",
+   "rank": 61,
+   "source": "Novikov et ali (AlphaEvolve 2025)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "4x4x6",
+   "rank": 73,
+   "source": "Smirnov 2023",
+   "catalogue_claims": null
+  },
+  {
+   "format": "4x4x7",
+   "rank": 85,
+   "source": "Novikov et ali (AlphaEvolve 2025)",
+   "catalogue_claims": null
+  },
+  {
+   "format": "4x4x8",
+   "rank": 96,
+   "source": "Perminov 2026",
+   "catalogue_claims": 95
+  },
+  {
+   "format": "4x5x5",
+   "rank": 76,
+   "source": "Fawzi et ali 2022",
+   "catalogue_claims": null
+  },
+  {
+   "format": "4x5x6",
+   "rank": 90,
+   "source": "Kauers and Wood 2025",
+   "catalogue_claims": null
+  },
+  {
+   "format": "4x5x7",
+   "rank": 104,
+   "source": "Kauers and Wood 2025",
+   "catalogue_claims": null
+  },
+  {
+   "format": "4x5x8",
+   "rank": 118,
+   "source": "Perminov 2026",
+   "catalogue_claims": null
+  },
+  {
+   "format": "4x6x6",
+   "rank": 105,
+   "source": "⟨2×2×2:7⟩ ⊗ ⟨2×3×3:15⟩",
+   "catalogue_claims": null
+  },
+  {
+   "format": "4x6x7",
+   "rank": 123,
+   "source": "Kauers and Wood 2025",
+   "catalogue_claims": null
+  },
+  {
+   "format": "4x6x8",
+   "rank": 140,
+   "source": "⟨2×2×2:7⟩ ⊗ ⟨2×3×4:20⟩",
+   "catalogue_claims": null
+  },
+  {
+   "format": "4x7x7",
+   "rank": 144,
+   "source": "Kauers and Wood 2025",
+   "catalogue_claims": null
+  },
+  {
+   "format": "4x7x8",
+   "rank": 161,
+   "source": "Perminov 2026",
+   "catalogue_claims": null
+  },
+  {
+   "format": "4x8x8",
+   "rank": 180,
+   "source": "Perminov 2026",
+   "catalogue_claims": null
+  },
+  {
+   "format": "5x5x5",
+   "rank": 93,
+   "source": "Moosbauer and Poole 2025",
+   "catalogue_claims": null
+  },
+  {
+   "format": "5x5x6",
+   "rank": 110,
+   "source": "Kauers and Wood 2025",
+   "catalogue_claims": null
+  },
+  {
+   "format": "5x5x7",
+   "rank": 127,
+   "source": "Kauers and Wood 2025",
+   "catalogue_claims": null
+  },
+  {
+   "format": "5x5x8",
+   "rank": 144,
+   "source": "Kauers and Wood 2025",
+   "catalogue_claims": null
+  },
+  {
+   "format": "5x6x6",
+   "rank": 130,
+   "source": "Kauers and Wood 2025",
+   "catalogue_claims": null
+  },
+  {
+   "format": "5x6x7",
+   "rank": 150,
+   "source": "Kauers and Wood 2025",
+   "catalogue_claims": null
+  },
+  {
+   "format": "5x6x8",
+   "rank": 170,
+   "source": "Kauers and Wood 2025",
+   "catalogue_claims": null
+  },
+  {
+   "format": "5x7x7",
+   "rank": 176,
+   "source": "Kauers and Wood 2025",
+   "catalogue_claims": null
+  },
+  {
+   "format": "5x7x8",
+   "rank": 204,
+   "source": "Perminov 2026",
+   "catalogue_claims": null
+  },
+  {
+   "format": "5x8x8",
+   "rank": 230,
+   "source": "3 ⟨2×4×4:26⟩ + 4 ⟨3×4×4:38⟩",
+   "catalogue_claims": null
+  },
+  {
+   "format": "6x6x6",
+   "rank": 153,
+   "source": "Moosbauer and Poole 2025",
+   "catalogue_claims": null
+  },
+  {
+   "format": "6x6x7",
+   "rank": 183,
+   "source": "Kauers and Wood 2025",
+   "catalogue_claims": null
+  },
+  {
+   "format": "6x6x8",
+   "rank": 203,
+   "source": "⟨2×2×2:7⟩ ⊗ ⟨3×3×4:29⟩",
+   "catalogue_claims": null
+  },
+  {
+   "format": "6x7x7",
+   "rank": 212,
+   "source": "Perminov 2026",
+   "catalogue_claims": null
+  },
+  {
+   "format": "6x7x8",
+   "rank": 238,
+   "source": "Perminov 2026",
+   "catalogue_claims": null
+  },
+  {
+   "format": "6x8x8",
+   "rank": 266,
+   "source": "⟨2×2×2:7⟩ ⊗ ⟨3×4×4:38⟩",
+   "catalogue_claims": null
+  },
+  {
+   "format": "7x7x7",
+   "rank": 249,
+   "source": "⟨4×4×4:48⟩ + 3 ⟨3×3×4:29⟩ + 3 ⟨3×4×4:38⟩",
+   "catalogue_claims": null
+  },
+  {
+   "format": "7x7x8",
+   "rank": 277,
+   "source": "⟨3×3×4:29⟩ + 2 ⟨4×4×4:48⟩ + 4 ⟨3×4×4:38⟩",
+   "catalogue_claims": null
+  },
+  {
+   "format": "7x8x8",
+   "rank": 306,
+   "source": "3 ⟨3×4×4:38⟩ + 4 ⟨4×4×4:48⟩",
+   "catalogue_claims": null
+  },
+  {
+   "format": "8x8x8",
+   "rank": 336,
+   "source": "⟨2×2×2:7⟩ ⊗ ⟨4×4×4:48⟩",
+   "catalogue_claims": null
+  }
+ ]
+}
